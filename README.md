@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Loan EMI Calculator
 
 A small React + Vite app that calculates the monthly EMI, total interest and total payment for a loan. No backend, no database, no extra runtime dependencies.
@@ -53,3 +54,7 @@ src/
 | ₹10,00,000 | 8.5% | 20 years | ₹8,678.23 |
 | ₹5,00,000 | 10% | 5 years | ₹10,623.52 |
 | ₹1,00,000 | 0% | 12 months | ₹8,333.33 |
+=======
+# Credit-samandhaan-Assessment
+Assessment for Credit Samadhaan
+>>>>>>> 3d4d70a683500628bde3f38ea1201cf01d0628e8
